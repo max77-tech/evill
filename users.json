@@ -1,0 +1,10 @@
+{
+    "moderator": {
+        "password": "evilmodawm111",
+        "role": "admin"
+    },
+    "user": {
+        "password": "user123",
+        "role": "viewer"
+    }
+}
